@@ -1,0 +1,68 @@
+ python .\uc1_first_call.py
+**********
+{
+  "id": "msg_011ChRz6B3BX5cri4wPo4Smf",
+  "container": null,
+  "content": [
+    {
+      "citations": null,
+      "text": "An order tracking number lets you look up the current status and location of a shipment, so you can follow it from the seller or warehouse to your door.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-haiku-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 24,
+    "output_tokens": 43,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": null,
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}
+
+Top-level fields:
+id: msg_011ChRz6B3BX5cri4wPo4Smf
+type: message
+role: assistant
+model: claude-haiku-5-5
+content: [TextBlock(citations=None, text='An order tracking number lets you look up the current status and location of a shipment, so youcan follow it from the seller or warehouse to your door.', type='text')]
+stop_reason: end_turn
+stop_sequence: None
+usage: Usage(cache_creation=CacheCreation(ephemeral_1h_input_tokens=0, ephemeral_5m_input_tokens=0), cache_creation_input_tokens=0, cache_read_input_tokens=0, inference_geo='global', input_tokens=24, output_tokens=43, output_tokens_details=OutputTokensDetails(thinking_tokens=0), server_tool_use=None, service_tier='standard', speed='standard')
+**********
+
+Text content:
+An order tracking number lets you look up the current status and location of a shipment, so you can follow it from the seller or warehouse to your door.
+
+Text content:
+An order tracking number lets you look
+stop_reason: max_tokens
+stop_sequence: None
+**********
+
+Text content:
+An order tracking number lets you look up the current status and location of a shipment, so you can see where your package is on its way to you
+stop_reason: stop_sequence
+stop_sequence: .
+**********
+
+
+Notes :
+Error when max_tokens is passed as a negative number. When Zero is passed no content is printed, but no error
+anthropic.BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'max_tokens: must be greater than or equal to 0'}, 'request_id': 'req_011ChRzuwHGwMfkjgcJdH8FC'}
